@@ -9,10 +9,12 @@ CREAR ALMACENES
 
 - Lista de almacenes
 
+Renombré el almacén principal a Almacén central y creé el de Tienda Vigo
 <img width="1920" height="262" alt="imagen" src="https://github.com/user-attachments/assets/f0dff486-d02b-4012-ae7f-326408aac35c" />
 
 - Configuracion Almacen nuevo
-
+- 
+Configuré Tienda Vigo usando su dirección de entrega dentro de ParguelaPlus S.L.
 <img width="1910" height="488" alt="imagen" src="https://github.com/user-attachments/assets/493f2d43-605d-43a4-a98d-fe972639bb43" />
 
 
@@ -22,6 +24,11 @@ CONFIGURAR PORTATILES
   
 <img width="1910" height="643" alt="imagen" src="https://github.com/user-attachments/assets/f6f2b2b6-a434-466b-8e8f-c432d86926d3" />
 <img width="1910" height="643" alt="imagen" src="https://github.com/user-attachments/assets/2f0d4bfa-ebf4-4e00-a82d-e3c7aa867788" />
+
+
+**(Faltan la explicación de HW-007 y las licencias)**
+
+No se incluyen HW-007 ni las licencias en el ajuste de inventario  porque en Odoo están configurados como productos de tipo Servicio 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -86,6 +93,26 @@ Ejercicio 4
 
 <img width="1920" height="409" alt="imagen" src="https://github.com/user-attachments/assets/e2dbaa47-c8f0-45a0-ac61-16a5a3cbc655" />
 
+
+**Lista de pedidos con estado de entrega y de factura**
+  <img width="1918" height="273" alt="imagen" src="https://github.com/user-attachments/assets/8d552b2a-063f-4a7d-9de2-e56dc52b89f4" />
+
+
+**Pedido S00001 con sus dos entregas**
+ <img width="1918" height="795" alt="imagen" src="https://github.com/user-attachments/assets/c42ee790-57f0-4fbe-8a49-549195e3a2b0" />
+
+
+**Albarán WH/OUT/00001 con entrega parcial**
+<img width="1918" height="795" alt="imagen" src="https://github.com/user-attachments/assets/ba607d43-451c-41d6-acd2-c46f96a3df4e" />
+
+**Facturas F2026-0107 y F2026-0108 pagadas**
+<img width="1918" height="795" alt="imagen" src="https://github.com/user-attachments/assets/0e8449a7-d9cc-4022-9d96-54d2cf7c6e63" />
+<img width="1918" height="795" alt="imagen" src="https://github.com/user-attachments/assets/9e91f946-73c5-44fa-9f86-7743b5b32e5a" />
+
+**Stock de HW-001 por número de serie**
+<img width="1918" height="322" alt="imagen" src="https://github.com/user-attachments/assets/34598a84-45bf-496c-98c9-625cdf7abb75" />
+
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 Ejercicio 5 
@@ -148,12 +175,37 @@ Le pedi a la IA que me dijese alguna traduccion, por ejemplo, en la ficha de la 
 
 
 
+CORRECCIÓN:
+
+Las capturas que faltaban las puse junto con una breve descripcion en **negrita**
+
+- La tienda tiene dos direcciones: un contacto suelto «ParguelaPlus S.L., Tienda Vigo», que es el que usa el almacén, y la dirección de entrega Tienda Vigo. Deja en el almacén la dirección de entrega y archiva el contacto.
+
+<img width="1920" height="968" alt="imagen" src="https://github.com/user-attachments/assets/ce10f2d7-e5e9-4210-abee-3c267ddcfc19" />
+<img width="1278" height="642" alt="imagen" src="https://github.com/user-attachments/assets/64fe9f31-effc-43b3-8a2c-359d6d990c82" />
 
 
+- A la factura de Infodistribución (FACTU/2026/11/0001) le falta la referencia ID-78105.
+<img width="1920" height="968" alt="imagen" src="https://github.com/user-attachments/assets/c611d1c5-f5ce-4d7e-a9b7-99d71f7d979f" />
 
 
+- No existe la F2026-0108: el pedido S00001 tiene 3 entregados y solo 2 facturados. Crea la factura de la unidad que falta (1.087,79 €), confírmala y cóbrala. Hasta entonces el pedido no está «Completamente facturado».
+
+<img width="1918" height="806" alt="imagen" src="https://github.com/user-attachments/assets/38afd009-2f39-416a-8357-ae41a385b5cb" />
+<img width="1918" height="806" alt="imagen" src="https://github.com/user-attachments/assets/27a5eb43-637d-4f8e-a106-c5c189273a2c" />
+<img width="1918" height="273" alt="imagen" src="https://github.com/user-attachments/assets/0a535382-8a21-4dc2-a216-9b5c53e0fedd" />
 
 
+- README: solo hay capturas con un título. Faltan la explicación de HW-007 y las licencias, la copia final (nombre y fecha) y varias capturas pedidas: la lista de pedidos con el estado de entrega y de factura, el pedido con sus dos entregas, el WH/OUT/00001 con el mensaje de la entrega parcial, las facturas F2026-0107 y F2026-0108 y el stock de HW-001 por número de serie.
+
+
+Copia final
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+- **Nombre del fichero¡:** `real_2026-12-03_11-10-14.zip`
+- **Fecha corrección:** `09/12/2026`
+
+----------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
